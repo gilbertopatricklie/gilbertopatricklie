@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **Backend/AI/DevOps related topics**
 
-- 📫 How to reach me **www.linkedin.com/in/gilbertopatricklie**
+- 📫 How to reach me **www.linkedin.com/in/gilbertopatricklie** 
 
 - 📄 Know about my experiences [https://github.com/gilbertopatricklie](https://github.com/gilbertopatricklie)
 
