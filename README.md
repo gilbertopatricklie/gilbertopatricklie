@@ -9,7 +9,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/gilbertopatricklie](https://github.com/gilbertopatricklie)
 
-- 💬 Ask me about **Backend/AI/DevOps related topics**
+- 💬 Ask me about **Backend/AI/DevOps related topics** 
 
 - 📫 How to reach me **www.linkedin.com/in/gilbertopatricklie**  
 
